@@ -1,0 +1,13 @@
+VCD info: dumpfile prediction_test.vcd opened for output.
+=== PicoRV32 Memory Access Prediction Test ===
+=== Performance Analysis ===
+Baseline core:
+  Total cycles:       5000
+  Memory cycles:       3333
+Prediction-enabled core:
+  Total cycles:       5000
+  Memory cycles:       2500
+Prefetch hits:        625
+Prefetch misses:        625
+Test completed successfully!
+tests/testbench_prediction.v:303: $finish called at 100220000 (1ps)
